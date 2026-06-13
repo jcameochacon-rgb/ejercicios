@@ -1,4 +1,4 @@
-import styles from "./ExerciseCard.module.css";
+import "./ExerciseCard.css";
 
 type ExerciseCardProps = {
   title: string;
@@ -12,15 +12,15 @@ export default function ExerciseCard({
   image,
 }: ExerciseCardProps) {
   return (
-    <article className={styles.exerciseCard}>
-      <img className={styles.exerciseImage} src={image} alt={title} />
+    <article className="exercise-card">
+      <img className="exercise-image" src={image} alt={title} />
 
-      <div className={styles.exerciseContent}>
+      <div className="exercise-content">
         <h2>{title}</h2>
         <p>{description}</p>
       </div>
 
-      <span className={styles.exerciseArrow}>›</span>
+      <span className="exercise-arrow">›</span>
     </article>
   );
 }
