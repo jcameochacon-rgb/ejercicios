@@ -1,0 +1,35 @@
+.exerciseCard {
+    width: 100px;
+    height: 86px;
+    background-color: #292932;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    padding: 8px 18px 9px 10px;
+    gap: 8px;
+}
+.exerciseImage {
+    width: 70px;
+    height: 70px;
+    border-radius: 6px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.exerciseContent {
+    flex: 1;
+}
+
+.exerciseContent h2{
+    margin: 0 0 8px 0;
+    color: #f2f2f4;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.exerciseContent p {
+    margin: 0;
+    font-size: 34px;
+    font-weight: 300;
+    line-height: 1;
+}
