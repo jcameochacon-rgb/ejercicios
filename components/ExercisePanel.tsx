@@ -27,7 +27,7 @@ const exercises = [
 export default function ExercisePanel() {
   return (
     <section className="exercise-panel">
-      <p className="panel-info">info</p>
+      
 
       <div className="panel-header">
         <h1>Exercícios</h1>
