@@ -1,0 +1,35 @@
+.exercise-panel {
+  width: 380px;
+}
+
+.panel-info {
+  margin: 0 0 5px 0;
+  color: #77777f;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.panel-header h1 {
+  margin: 0;
+  color: #e9e9ee;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.panel-header span {
+  color: #c4c4cb;
+  font-size: 16px;
+}
+
+.cards-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
